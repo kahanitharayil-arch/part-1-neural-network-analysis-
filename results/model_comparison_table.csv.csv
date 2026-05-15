@@ -1,0 +1,6 @@
+Experiment,Hidden Units,Learning Rate,Batch Size,Activation,Test Accuracy,Test Loss,Churn Precision,Churn Recall,Churn F1-Score
+Baseline,"[64, 32]",0.001,32,relu,0.98,0.1344,0.25,0.1667,0.2
+Deeper Network (3 layers),"[128, 64, 32]",0.001,32,relu,0.985,0.2019,0.0,0.0,0.0
+High Learning Rate,"[64, 32]",0.01,32,relu,0.975,0.2889,0.1667,0.1667,0.1667
+Low Learning Rate,"[64, 32]",0.0001,32,relu,0.985,0.0683,0.0,0.0,0.0
+Tanh Activation + Large Batch,"[64, 32]",0.001,128,tanh,0.985,0.0636,0.0,0.0,0.0
